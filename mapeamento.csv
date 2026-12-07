@@ -1,0 +1,104 @@
+﻿id;titulo;descricao;responsavel;status;prioridade;inicio;prazo;progresso;id_pai
+xl1;Mapeamento Estoques Terminais CX;"Automatizar o recebimento dos dados dos terminais
+Padronizar os dados recebidos
+Enviar para um Excel
+Montar um BI (Carlos)
+Solicitante: Lucas Wagner, Mateus Leão";Arthur Henrique Pereira da Cruz;Em Andamento;Media;2026-10-19;;0;
+xl2;Sistema notas transbordo;"Conseguir informações sobre os CT-es com os transbordos
+-> Falar com Antonelli (Rhall) e Toninho (ATT) - Baltazar (OK)
+-> Falar com Russo para entender e pegar o sistema de cruzamento de dados - Pedro (OK)
+-> Reunião com o Joel para alinhamento dos dados (OK)
+-> Conseguir documentos com a Rhall
+Avançar com plataforma multimodal e abas de execução comercial
+Responsáveis originais: Pedro Henrique Losque da Silveira, João Victor Bremenkamp Baltazar
+Solicitante: Baltazar";Pedro Henrique Losque da Silveira;Em Andamento;Media;2026-07-08;2026-10-16;0;
+xl3;Análise Oeste -> Norte Amaggi;"Montar lista de cidades e preços por cidade para as rotas
+Solicitante: Lucas Martins";Marcus Vinicius Wendel Jordao;Em Revisão;Alta;2026-10-26;2026-10-28;0;
+xl4;Projeto Plantão Inteligente;"- Expandindo base para outras carteiras - Lorenzo
+- Abrir PDCA em reunião semanal com time 
+- Marcar reunião de mentoria";Pedro Henrique Losque da Silveira;Em Andamento;Alta;2026-10-05;2026-10-30;0;
+xl5;Projeto Prime;"- Abrir PDCA em reunião semanal com time 
+- Marcar reunião de mentoria";Pedro Henrique Losque da Silveira;Em Andamento;Alta;2026-10-05;2026-10-30;0;
+xl6;Modelo de cálculo do flat price e dados Grão Direto;"Falar com Gabriel sobre o sistema e dados (OK)
+Implementar calculo no modelo IM RMS (OK)
+Coletar preços pelo Grão Direto (Aguardando a API)
+Automatizar coleta dos dados (OK)
+Solicitante: Baltazar";Marcus Vinicius Wendel Jordao;Em Andamento;Media;2026-07-08;2026-10-30;0;
+xl7;Marcar reunião com empresas Ferti;"Marcar reunião com Fertipar e Mosaic para entender pontos do mercado de fertilizantes
+- Fertipar (OK)
+- Mosaic (Negada)
+- Global SFS 
+- Rocha LDP
+Responsáveis originais: Marcus Vinicius Wendel Jordao, João Victor Bremenkamp Baltazar
+Solicitante: Balta";Marcus Vinicius Wendel Jordao;Em Andamento;Alta;2026-06-01;2026-11-06;0;
+xl8;Ajustes e adições no estudo de líquidos (Material Carteira Líquidos);"- Abrir fluxos do etanol por tipo (hidratado e anidro) - OK
+- listar bandeiras branca - OK
+- Ajustar preços todos para R$/m3 
+- Qual share real das bases secundárias em NPR?
+- Share raio 200km bases NPR
+- Ajustar preço de transbordo dos NBAs dos fretes que vão para base secundárias no NPR
+- Colocar produção Repar e importação 2025 - OK
+Responsáveis originais: Maria Eduarda Zarychta Fabio, Marcus Vinicius Wendel Jordao, Pedro Henrique Losque da Silveira";Maria Eduarda Zarychta Fabio;Em Andamento;Media;2026-03-23;2026-11-06;0;
+xl9;Montar material para RD Liverson;"Montar material IM & Pricing para apresentar na RD PCO
+- Curto prazo
+- Longo prazo
+trazer informações fora do dia a dia
+linguagem clara e fácil
+fazer quiz de pesquisa ao longo da apresentação
+~-~-~-~-~-~-~-~-~-~-~-~
+1. Mercado - tendencias do agro
+2. Tecnologia - soluções de IA, mudanças no mundo, tecnologia do agro
+Responsáveis originais: Maria Eduarda Zarychta Fabio, Marcus Vinicius Wendel Jordao
+Solicitante: Liverson";Maria Eduarda Zarychta Fabio;A Fazer;Media;2026-10-16;2026-11-09;0;
+xl10;Comitê Pricing;"Atualizar e montar slides comitê
+- Mapa de vendas
+- Preços NBAs
+- Market share
+- Flat price
+- Comercialização/Colheita
+- Açúcar e paridade
+- Exportação
+- Impactos CBS
+- El Niño
+Responsáveis originais: Maria Eduarda Zarychta Fabio, Marcus Vinicius Wendel Jordao";Maria Eduarda Zarychta Fabio;Em Andamento;Alta;2026-11-03;2026-11-11;0;
+xl11;Marcar agendas em SP;Agendas reunião com clientes em SP;Marcus Vinicius Wendel Jordao;A Fazer;Media;2026-11-03;2026-11-13;0;
+xl12;Calendário de safras - Atuação IM & Pricing;"-Mapear períodos importantes para a safra das diferentes culturas acompanhadas - soja, milho, farelo, açúcar
+-Comercialização, plantio, colheita
+-Determinar momento da entrada do IM na negociação e captar oportunidades";Arthur Henrique Pereira da Cruz;A Fazer;Media;2026-10-19;2026-11-30;0;
+xl13;Apresentação Material Industriais;Montagem e apresentação do book Industrial;Maria Eduarda Zarychta Fabio;A Fazer;Alta;2026-09-21;2026-11-30;0;
+xl14;Apresentação Material Carteira Fertilizantes;"-Marcar apresentação material
+Solicitante: Baltazar";Marcus Vinicius Wendel Jordao;Em Andamento;Alta;2026-04-24;2026-11-30;0;
+xl15;Avaliar teste OTM via Vertti - Malha Norte;"Fazer um teste de contratação de multimodal modelo OTM RMS via sistema Vertti
+- Avaliar com Norte a possibilidade de usar o sistema deles
+- Levantar os pontos necessários
+- Realizar o teste
+Solicitante: Mayco";Marcus Vinicius Wendel Jordao;A Fazer;Media;2026-10-26;2026-12-11;0;
+fr1;Frente: Multimodal;Agrupador das ações de Multimodal (mapeamento antigo).;;A Fazer;Media;;;0;
+pl1;Solicitar ao Mateus revisão da base Multimodal: contatos, inclusões, exclusões e responsáveis.;;Pedro Henrique Losque da Silveira;A Fazer;Media;;2026-11-15;0;fr1
+pl2;Iniciar a pesquisa NPS multimodal;;Pedro Henrique Losque da Silveira;A Fazer;Media;;2026-11-17;0;fr1
+fr2;Frente: NPS Estruturação;Agrupador das ações de NPS Estruturação (mapeamento antigo).;;A Fazer;Media;;;0;
+pl3;"Consolidar custo da solução, horas economizadas e benefícios de centralização e governança; consultar Joyce sobre HH, sigilo e acompanhamento.";Responsáveis originais: Pedro e Balta;Pedro Henrique Losque da Silveira;A Fazer;Media;;2026-11-06;0;fr2
+pl4;Produzir apresentação ilustrada com metodologia de criação de campanhas e inclusão das bases.;;Arthur Henrique Pereira da Cruz;A Fazer;Media;;2026-11-19;0;fr2
+pl5;Segmentar campanhas por carteira (filtro de carteira).;;Pedro Henrique Losque da Silveira;Concluído;Media;;;100;fr2
+pl6;Validar e ajustar bases recebidas das áreas.;Responsáveis originais: Pedro e Balta;Pedro Henrique Losque da Silveira;Concluído;Media;;;100;fr2
+pl7;"Registrar reuniões de squads, decisões e evolução das iniciativas; utilizar atas como evidências.";;João Victor Bremenkamp Baltazar;A Fazer;Media;;2026-12-01;0;fr2
+fr3;Frente: Soluções Tecnológicas;Agrupador das ações de Soluções Tecnológicas (mapeamento antigo).;;A Fazer;Media;;;0;
+pl8;Consolidar custos de desenvolvimento e ganhos de produtividade das automações.;"Prazo original: ""A definir""";Pedro Henrique Losque da Silveira;A Fazer;Media;;;0;fr3
+pl9;Avaliar com Auditoria impactos financeiros da mitigação de riscos e não conformidades.;"Prazo original: ""A definir""";Pedro Henrique Losque da Silveira;A Fazer;Media;;;0;fr3
+pl10;Finalizar ajustes no Flat Price e Safra: média histórica de 5 anos e datas dos gráficos.;;Pedro Henrique Losque da Silveira;A Fazer;Media;;2026-11-05;0;fr3
+pl11;Estruturar upside quantitativo e qualitativo: HH, centralização, rastreabilidade e governança.;;Pedro Henrique Losque da Silveira;A Fazer;Media;;2026-11-13;0;fr3
+pl12;Avaliar incorporação de projeções internas de exportação aos gráficos COMEX da aba Mercado.;"Prazo original: ""Planejamento 2027""";Marcus Vinicius Wendel Jordao;A Fazer;Media;;;0;fr3
+pl13;Estudar indicadores de aderência das projeções e sinergia com projeto CCQ de Marcos.;"Prazo original: ""Planejamento 2027""";Marcos;A Fazer;Media;;;0;fr3
+fr4;Frente: Não Granéis;Agrupador das ações de Não Granéis (mapeamento antigo).;;A Fazer;Media;;;0;
+pl14;"Apresentar material a Freiman e Mayco; formalizar resultados por e-mail e solicitar validação.";;Equipe de Mercado;A Fazer;Media;;2026-11-16;0;fr4
+pl15;"Apresentar estudo e formalizar principais pontos; considerar material enviado à Marcela.";"Prazo original: ""A definir""";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
+pl16;Manter frente no escopo e priorizar desenvolvimento das análises.;"Prazo original: ""Próximos 2 meses""";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
+pl17;Encaminhar por e-mail os materiais finalizados e obter aceite formal dos responsáveis.;"Prazo original: ""Após cada entrega""";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
+pl18;Compartilhar informações relevantes nos grupos gerais e específicos das carteiras, conforme disponibilidade.;"Prazo original: ""Diariamente*""
+Responsáveis originais: Maria/Marcus";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
+pl19;Ampliar distribuição de informações da carteira Industrial.;"Prazo original: ""Contínuo""";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
+pl20;Organizar estudos, relatórios, rotas, preços e análises como evidências de entrega.;"Prazo original: ""Contínuo""";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
+pl21;Levantar histórico de negociações Ipiranga (etanol e diesel) com informações do Edu.;;Maria Eduarda Zarychta Fabio;A Fazer;Media;;2026-11-13;0;fr4
+pl22;Comparar propostas iniciais e finais, incluindo evolução de preços e volumes.;;Maria Eduarda Zarychta Fabio;A Fazer;Media;;2026-11-13;0;fr4
+pl23;Verificar contribuições adicionais, incluindo Atvos.;;Maria Eduarda Zarychta Fabio;A Fazer;Media;;2026-11-13;0;fr4
+pl24;Não considerar Agrária como ganho realizado, pois a negociação não teve continuidade.;"Prazo original: ""Sem prazo""";Maria Eduarda Zarychta Fabio;A Fazer;Media;;;0;fr4
